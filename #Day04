@@ -1,0 +1,55 @@
+# Day 4 – DSA Journey
+
+## Topics Covered
+
+Today, I learned the logic and optimization techniques for the following problems:
+
+1. **Count Digits in a Number**
+   - Count the total number of digits in a given number.
+
+2. **Palindrome Number**
+   - Check whether a number reads the same forward and backward.
+
+3. **Armstrong Number**
+   - Check whether a number is equal to the sum of its digits raised to the power of the total number of digits.
+
+4. **Print All Factors (Divisors) of a Number**
+   - Find all numbers that divide the given number without leaving a remainder.
+
+## Optimization Learned
+
+- Learned optimized approaches to reduce unnecessary iterations.
+- Used the square root approach (√n) to find factors efficiently.
+
+## Key Learning
+
+Understood the logic, iteration, time complexity, and space complexity of these problems.
+
+**Day 4 Completed!**# Day 4 – DSA Journey
+
+## Topics Covered
+
+Today, I learned the logic and optimization techniques for the following problems:
+
+1. **Count Digits in a Number**
+   - Count the total number of digits in a given number.
+
+2. **Palindrome Number**
+   - Check whether a number reads the same forward and backward.
+
+3. **Armstrong Number**
+   - Check whether a number is equal to the sum of its digits raised to the power of the total number of digits.
+
+4. **Print All Factors (Divisors) of a Number**
+   - Find all numbers that divide the given number without leaving a remainder.
+
+## Optimization Learned
+
+- Learned optimized approaches to reduce unnecessary iterations.
+- Used the square root approach (√n) to find factors efficiently.
+
+## Key Learning
+
+Understood the logic, iteration, time complexity, and space complexity of these problems.
+
+**Day 4 Completed!**

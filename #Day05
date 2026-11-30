@@ -1,0 +1,45 @@
+# Day 5 – Frequency Map (Dictionary)
+
+## 📌 Topic: Frequency Map / Counting Frequencies
+
+Today, I learned how to count the frequency of elements and store their counts in a Python dictionary.
+
+A frequency map stores each unique element as a key and its occurrence count as the value.
+
+## 📚 Concepts Covered
+
+1. Understanding Frequency Maps.
+2. Storing element frequencies using a normal Python dictionary.
+3. Using a `for` loop to count and update frequencies.
+4. Understanding the HashMap approach.
+5. Solving frequency-counting problems using both methods.
+
+## 💻 Methods Practiced
+
+### 1. Normal Dictionary + Loop
+- Create an empty dictionary.
+- Iterate through the given elements.
+- Check whether an element already exists.
+- Update its frequency or initialize it to 1.
+
+### 2. HashMap Approach
+- Used the HashMap concept for storing key-value pairs.
+- Practiced counting the occurrences of elements.
+- Understood how keys represent elements and values represent their frequencies.
+
+## ⏱️ Time and Space Complexity
+
+- **Time Complexity:** O(n) – Each element is processed once.
+- **Space Complexity:** O(k) – Where k represents the number of unique elements.
+
+## 🎯 Learning Outcome
+
+- Understood how frequency maps work.
+- Learned two approaches to count frequencies.
+- Improved understanding of Python dictionaries and hash-based counting.
+
+## 🚀 Progress
+
+Day 5 of my Python DSA learning journey.
+
+**Consistency is the key to mastering DSA!**

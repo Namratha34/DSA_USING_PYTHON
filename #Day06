@@ -1,0 +1,228 @@
+# Day 6 – Hashing in Python & Recursion
+
+## 1. Hashing in Python
+
+### What is Hashing?
+Hashing is a technique used to store and retrieve data efficiently using hash values.
+
+- A hash function generates an integer hash value for an object.
+- Python uses hashing internally in data structures like dictionaries and sets.
+- Hash values help locate stored data quickly.
+- Hashing reduces the need to search through every element.
+
+### Python Hash Function
+
+Python provides a built-in `hash()` function to generate a hash value for hashable objects.
+
+```python
+name = "Python"
+
+result = hash(name)
+
+print(result)
+```
+
+### How Hashing Works
+1. A key is passed to the hash function.
+2. The hash function generates a hash value.
+3. The hash table uses this value to locate the appropriate storage position.
+4. The corresponding value is retrieved.
+
+### Hashing in Dictionary
+
+```python
+student = {
+    "name": "Rahul",
+    "age": 20,
+    "city": "Bangalore"
+}
+
+print(student["name"])
+```
+
+**Output:**
+```text
+Rahul
+```
+
+### Important Concepts
+- Hash Function
+- Hash Value
+- Hash Table
+- Hash Collision
+- Dictionary and Set
+
+### Time Complexity
+
+| Operation | Average Time |
+|---|---|
+| Dictionary Lookup | O(1) |
+| Dictionary Insertion | O(1) |
+| Set Lookup | O(1) |
+| Set Insertion | O(1) |
+
+---
+
+## 2. Recursion
+
+### What is Recursion?
+Recursion is a programming technique in which a function calls itself to solve a problem by breaking it into smaller subproblems.
+
+Every recursive function generally contains:
+
+1. **Base Case:** The condition that stops recursion.
+2. **Recursive Case:** The part where the function calls itself.
+
+### Example: Basic Recursion
+
+```python
+def countdown(n):
+    if n == 0:
+        return
+
+    print(n)
+    countdown(n - 1)
+
+countdown(5)
+```
+
+**Output:**
+```text
+5
+4
+3
+2
+1
+```
+
+---
+
+## 3. Types of Recursion
+
+### A. Head Recursion
+
+In head recursion, the recursive function call happens before the main processing or operation.
+
+**Example:**
+
+```python
+def head_recursion(n):
+    if n == 0:
+        return
+
+    head_recursion(n - 1)
+    print(n)
+
+head_recursion(5)
+```
+
+**Output:**
+```text
+1
+2
+3
+4
+5
+```
+
+### B. Tail Recursion
+
+In tail recursion, the recursive function call is the last operation performed by the function.
+
+**Example:**
+
+```python
+def tail_recursion(n):
+    if n == 0:
+        return
+
+    print(n)
+    tail_recursion(n - 1)
+
+tail_recursion(5)
+```
+
+**Output:**
+```text
+5
+4
+3
+2
+1
+```
+
+---
+
+## 4. Recursion Tree
+
+A recursion tree represents how recursive function calls are expanded and executed.
+
+### Head Recursion Tree
+
+```text
+head(5)
+   |
+head(4)
+   |
+head(3)
+   |
+head(2)
+   |
+head(1)
+   |
+head(0) → Base Case
+   |
+   1
+   |
+   2
+   |
+   3
+   |
+   4
+   |
+   5
+```
+
+### Tail Recursion Tree
+
+```text
+tail(5) → Print 5
+   |
+tail(4) → Print 4
+   |
+tail(3) → Print 3
+   |
+tail(2) → Print 2
+   |
+tail(1) → Print 1
+   |
+tail(0) → Base Case
+```
+
+---
+
+## 5. Time and Space Complexity of Recursion
+
+For the above examples:
+
+| Complexity | Value | Explanation |
+|---|---|---|
+| Time Complexity | O(n) | Function executes n times |
+| Space Complexity | O(n) | Recursive calls occupy the call stack |
+
+**Note:** Python does not perform tail-call optimization, so tail recursion also uses O(n) stack space.
+
+---
+
+## 6. Today's Learning Summary
+
+- Understood the concept of hashing in Python.
+- Learned how the `hash()` function works.
+- Explored hashing in dictionaries.
+- Practiced examples using dictionaries and hashing methods.
+- Understood recursion and its working.
+- Learned head recursion and tail recursion.
+- Studied recursion trees with examples.
+- Understood time and space complexity of recursion.
+
+**Day 5 of Python DSA – Consistent Learning and Problem Solving!**

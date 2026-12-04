@@ -1,0 +1,68 @@
+# Day 9 – DSA Using Python | Sorting Algorithms
+
+## 📚 Topics Learned
+
+Today, I started learning **Sorting Algorithms** in Data Structures and Algorithms (DSA) using Python.
+
+### 1. Introduction to Sorting
+
+Sorting is the process of arranging elements in a particular order, usually:
+- Ascending Order
+- Descending Order
+
+There are different sorting techniques used to arrange elements efficiently.
+
+### 2. Selection Sort
+
+**Concept:** Selection Sort repeatedly finds the smallest element from the unsorted portion of the list and places it in its correct position.
+
+**Working Principle:**
+- Assume the first element is the minimum.
+- Compare it with the remaining elements.
+- Update the minimum index whenever a smaller element is found.
+- Swap the minimum element with the first element of the unsorted portion.
+- Repeat until the list is sorted.
+
+**Time Complexity:**
+- Best Case: O(n²)
+- Average Case: O(n²)
+- Worst Case: O(n²)
+
+**Space Complexity:** O(1)
+
+### 3. Bubble Sort
+
+**Concept:** Bubble Sort repeatedly compares adjacent elements and swaps them if they are in the wrong order.
+
+**Working Principle:**
+- Compare two adjacent elements.
+- Swap them if they are in the wrong order.
+- Continue comparing adjacent elements.
+- After each pass, the largest element reaches its correct position in ascending order.
+- Repeat until the list is sorted.
+
+**Time Complexity:**
+- Best Case: O(n) (with optimized implementation)
+- Average Case: O(n²)
+- Worst Case: O(n²)
+
+**Space Complexity:** O(1)
+
+### 4. Insertion Sort
+
+**Concept:** Insertion Sort builds a sorted portion of the list by inserting each element into its correct position.
+
+**Working Principle:**
+- Select an element as the key.
+- Compare the key with the elements before it.
+- Shift elements greater than the key one position to the right.
+- Insert the key into its correct position.
+- Repeat until the entire list is sorted.
+
+**Time Complexity:**
+- Best Case: O(n)
+- Average Case: O(n²)
+- Worst Case: O(n²)
+
+**Space Complexity:** O(1)
+

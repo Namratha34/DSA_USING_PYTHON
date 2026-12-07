@@ -1,0 +1,44 @@
+# Sorting Algorithms in Python
+
+Today, I learned and practiced two important sorting algorithms in Data Structures and Algorithms (DSA) using Python.
+
+## 1. Merge Sort
+
+- Merge Sort is a Divide and Conquer sorting algorithm.
+- It divides an array into smaller subarrays.
+- It recursively sorts the subarrays.
+- Finally, it merges them into a sorted array.
+
+**Time Complexity:**
+- Best Case: O(n log n)
+- Average Case: O(n log n)
+- Worst Case: O(n log n)
+
+**Space Complexity:** O(n)
+
+## 2. Quick Sort
+
+- Quick Sort is also a Divide and Conquer sorting algorithm.
+- It selects an element called the pivot.
+- It partitions the array based on the pivot.
+- It recursively sorts the left and right partitions.
+
+**Time Complexity:**
+- Best Case: O(n log n)
+- Average Case: O(n log n)
+- Worst Case: O(n²)
+
+**Space Complexity:** O(log n) on average for recursive calls.
+
+## Key Learnings
+
+- Understanding Divide and Conquer.
+- Learning how Merge Sort divides and merges arrays.
+- Understanding pivot selection and partitioning in Quick Sort.
+- Comparing sorting algorithms based on time and space complexity.
+
+## Language Used
+Python 🐍
+
+## Progress
+Continued my Python DSA learning journey by implementing and understanding Merge Sort and Quick Sort.

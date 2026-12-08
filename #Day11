@@ -1,0 +1,31 @@
+# Day 11 – Array Problems | Python DSA
+
+As part of my Python DSA journey, I solved three problems based on arrays today.
+
+## Problems Solved
+
+### 1. Find the Largest Element in an Array
+- Find the largest element present in the given array.
+- Practiced array traversal and element comparison.
+
+### 2. Find the Second Largest Element in an Array
+- Find the second largest distinct element in the array.
+- Practiced maintaining and updating the largest and second-largest values.
+
+### 3. Check if an Array Is Sorted or Not
+- Check whether the given array is sorted in non-decreasing order.
+- Practiced comparing consecutive elements.
+
+## Concepts Practiced
+- Arrays
+- Array Traversal
+- Conditional Statements
+- Element Comparison
+- Basic Problem-Solving Logic
+
+## Learning Outcome
+Improved my understanding of array operations and practiced solving basic DSA problems using Python.
+
+**Day 11 Completed! 🚀**
+
+Continuing my journey of learning Data Structures and Algorithms with Python, one day at a time.
